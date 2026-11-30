@@ -51,6 +51,7 @@ A practical robotics development journey covering ROS 2 fundamentals, robot mode
 ### 📫 Connect With Me
 
 - GitHub: [@Aswinmurugan4455](https://github.com/Aswinmurugan4455)
+- Gmail: aswinmurugan26@gmail.com
 
 ---
 
