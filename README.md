@@ -73,9 +73,9 @@ Designed and developed a personal portfolio website using React to showcase my t
 
 ## 📊 GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aswinmurugan4455&show_icons=true&theme=github_dark)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aswinmurugan4455&show_icons=true&theme=default)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aswinmurugan4455&layout=compact&theme=github_dark)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aswinmurugan4455&layout=compact&theme=default)
 
 ---
 
