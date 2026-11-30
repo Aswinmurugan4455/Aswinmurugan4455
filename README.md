@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Aswin Murugan 👋
 
-<!--
-**Aswinmurugan4455/Aswinmurugan4455** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Robotics Engineer | ROS 2 | Autonomous Systems
 
-Here are some ideas to get you started:
+I'm an engineering professional building my skills in robotics, autonomous systems, and software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently focused on learning and developing practical projects using **ROS 2, Python, C++, and Gazebo**.
+
+### 🛠️ Technical Skills
+
+- **Robotics:** ROS 2, URDF, TF2, RViz2
+- **Programming:** Python, C++
+- **Simulation:** Gazebo
+- **Tools:** Linux, Ubuntu, Git, GitHub
+- **Currently Learning:** Robot navigation, sensor integration, and autonomous systems
+
+### 🚀 Featured Projects
+
+**ROS 2 Robotics Learning**
+
+A hands-on learning journey covering ROS 2 fundamentals, robot description, simulation, sensors, and autonomous robotics.
+
+🔗 [View Project](https://github.com/Aswinmurugan4455/ros2-robotics-learning)
+
+### 🎯 Current Goals
+
+- Build practical robotics projects.
+- Develop strong ROS 2 and C++ skills.
+- Explore autonomous mobile robots.
+- Contribute to robotics and open-source projects.
+
+### 📫 Connect With Me
+
+- GitHub: [@Aswinmurugan4455](https://github.com/Aswinmurugan4455)
+
+---
+
+*Learning, building, and exploring robotics one project at a time.*
