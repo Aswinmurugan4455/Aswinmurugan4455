@@ -1,7 +1,7 @@
 # Hi, I'm Aswin Murugan 👋
 
 ### Software Developer | Robotics & Autonomous Systems Enthusiast
-![Profile Views](https://komarev.com)
+[![Profile Views](https://u8views.com)](https://u8views.com)
 
 
 I'm an engineering professional passionate about software development, robotics, and autonomous systems.
