@@ -3,11 +3,15 @@
 
 ### Software Developer | Robotics & Autonomous Systems | Industrial Automation
 
+[![Email](https://img.shields.io/badge/Email%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aswinmurugan26@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-aswin-murugan.vercel.app/)
+![Profile Views](https://komarev.com/ghpvc/?username=Aswinmurugan4455&label=Profile%20Views&color=0e75b6&style=for-the-badge)
+
+---
+
 I'm a Robotics and Automation engineering professional passionate about software development, autonomous robotics, and industrial automation.
 
 I have hands-on experience in PLC programming, HMI development, industrial robot programming, and software development. I'm currently expanding my expertise in robotics software, autonomous systems, and embedded technologies through practical engineering projects.
-
-🌐 **Portfolio:** [portfolio-aswin-murugan.vercel.app](https://portfolio-aswin-murugan.vercel.app/)
 
 ---
 
